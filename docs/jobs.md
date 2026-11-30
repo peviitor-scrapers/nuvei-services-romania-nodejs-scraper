@@ -7,14 +7,14 @@
 | CIF | 19016717 |
 | Brand | Nuvei |
 | Status | activ |
-| Location | Iasi |
+| Location | JUD. IAŞI, MUN. IAŞI, STR. SF. LAZĂR, NR.37, SPAŢIUL A, ET.5 |
 | Website | [https://www.nuvei.com](https://www.nuvei.com) |
 | Careers | [https://apply.workable.com/nuvei/](https://apply.workable.com/nuvei/) |
-| Last Scraped | 2026-11-29 |
+| Last Scraped | 2026-11-30 |
 
 ## Current Job Listings (3)
 
-_Generated: 2026-11-29T15:25:46.914Z_
+_Generated: 2026-11-30T18:58:03.562Z_
 
 ### Contract Specialist
 
