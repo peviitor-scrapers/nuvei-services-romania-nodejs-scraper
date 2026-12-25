@@ -10,11 +10,11 @@
 | Location | JUD. IAŞI, MUN. IAŞI, STR. SF. LAZĂR, NR.37, SPAŢIUL A, ET.5 |
 | Website | [https://www.nuvei.com](https://www.nuvei.com) |
 | Careers | [https://apply.workable.com/nuvei/](https://apply.workable.com/nuvei/) |
-| Last Scraped | 2026-12-24 |
+| Last Scraped | 2026-12-25 |
 
 ## Current Job Listings (2)
 
-_Generated: 2026-12-24T13:39:56.806Z_
+_Generated: 2026-12-25T13:30:30.810Z_
 
 ### DBA Team Lead
 
